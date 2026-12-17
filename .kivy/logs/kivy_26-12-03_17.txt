@@ -1,0 +1,149 @@
+[INFO   ] Logger: Record log in /storage/emulated/0/Project/.kivy/logs/kivy_26-12-03_17.txt
+[INFO   ] Kivy: v2.3.1
+[INFO   ] Kivy: Installed at "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/__init__.py"
+[INFO   ] Python: v3.13.13 (main, May 12 2026, 00:20:28) [GCC 11.4.0]
+[INFO   ] Python: Interpreter at "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/bin/python3"
+[INFO   ] Logger: Purge log fired. Processing...
+[INFO   ] Logger: Purge finished!
+[INFO   ] Factory: 195 symbols loaded
+[INFO   ] Image: Providers: img_tex, img_dds, img_sdl2, img_pil (img_ffpyplayer ignored)
+[INFO   ] Text: Provider: sdl2
+[INFO   ] Window: Provider: sdl2
+[INFO   ] GL: Using the "OpenGL ES 2" graphics system
+[INFO   ] GL: Backend used <sdl2>
+[INFO   ] GL: OpenGL version <b'OpenGL ES 3.2 V@0762.41 (GIT@f6b5df5188, I29aebc4401, 1758283784) (Date:09/19/25)'>
+[INFO   ] GL: OpenGL vendor <b'Qualcomm'>
+[INFO   ] GL: OpenGL renderer <b'Adreno (TM) 750'>
+[INFO   ] GL: OpenGL parsed version: 3, 2
+[INFO   ] GL: Texture max size <16384>
+[INFO   ] GL: Texture max units <16>
+[INFO   ] Window: auto add sdl2 input provider
+[INFO   ] Window: virtual keyboard not allowed, single mode, not docked
+[INFO   ] GL: NPOT texture support is available
+[WARNING] Deprecated property "<VariableListProperty name=padding_y>" of object "<kivy.uix.textinput.TextInput object at 0x6f2b4c2b30>" has been set, it will be removed in a future version
+[WARNING] Base: Unknown <android> provider
+[INFO   ] Base: Start application main loop
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:145: DeprecationWarning: "uni" parameter is deprecated since v2.5.1 and will be removed in a future release
+[WARNING] stderr:   pdf.add_font("MainFont", "", found_font, uni=True)
+[DEBUG  ] Reading 'head' table from disk
+[DEBUG  ] Decompiling 'head' table
+[DEBUG  ] Reading 'glyf' table from disk
+[DEBUG  ] Decompiling 'glyf' table
+[DEBUG  ] Reading 'loca' table from disk
+[DEBUG  ] Decompiling 'loca' table
+[DEBUG  ] Reading 'maxp' table from disk
+[DEBUG  ] Decompiling 'maxp' table
+[DEBUG  ] Reading 'post' table from disk
+[DEBUG  ] Decompiling 'post' table
+[DEBUG  ] Reading 'cmap' table from disk
+[DEBUG  ] Decompiling 'cmap' table
+[DEBUG  ] Reading 'hmtx' table from disk
+[DEBUG  ] Decompiling 'hmtx' table
+[DEBUG  ] Reading 'hhea' table from disk
+[DEBUG  ] Decompiling 'hhea' table
+[DEBUG  ] Reading 'OS/2' table from disk
+[DEBUG  ] Decompiling 'OS/2' table
+[DEBUG  ] Reading 'cmap' table from disk
+[DEBUG  ] Decompiling 'cmap' table
+[DEBUG  ] Reading 'name' table from disk
+[DEBUG  ] Decompiling 'name' table
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:151: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 10, "РАСЧЕТ ВНУТРЕННЕГО ВОДОСНАБЖЕНИЯ", ln=True, align='C')
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:153: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 8, "Выполнен по СП 30.13330.2020 «Внутренний водопровод и канализация зданий»", ln=True, align='C')
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:158: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 8, "1. Исходные данные", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:160: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 6, f"Тип потребителя: {data['consumer_name']}", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:161: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 6, f"Рассчитываемая система: {data['system_name']}", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:162: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 6, f"Количество водоразборных приборов (N): {data['N']:g} шт.", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:163: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 6, f"Количество потребителей (U): {data['U']:g} чел.", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:164: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 6, f"Количество этажей: {data['n_et']}", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:165: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 6, f"Высота этажа: {data['h_floor']:g} м", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:166: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 6, f"Длина расчетного участка (L): {data['L']:g} м", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:167: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 6, f"Материал труб: {'Сталь (старые)' if data['old_pipe'] else 'Сталь (новые)'}", ln=True)
+[WARNING] stderr: /storage/emulated/0/Project/water_calc.py:172: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=True use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+[WARNING] stderr:   pdf.cell(0, 8, "2. Определение расчетных расходов воды", ln=True)
+[INFO   ] Base: Leaving application in progress...
+[WARNING] stderr: Traceback (most recent call last):
+[WARNING] stderr:   File "/storage/emulated/0/Project/water_calc.py", line 664, in <module>
+[WARNING] stderr:     WaterCalcApp().run()
+[WARNING] stderr:     ~~~~~~~~~~~~~~~~~~^^
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/app.py", line 956, in run
+[WARNING] stderr:     runTouchApp()
+[WARNING] stderr:     ~~~~~~~~~~~^^
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/base.py", line 574, in runTouchApp
+[WARNING] stderr:     EventLoop.mainloop()
+[WARNING] stderr:     ~~~~~~~~~~~~~~~~~~^^
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/base.py", line 339, in mainloop
+[WARNING] stderr:     self.idle()
+[WARNING] stderr:     ~~~~~~~~~^^
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/base.py", line 383, in idle
+[WARNING] stderr:     self.dispatch_input()
+[WARNING] stderr:     ~~~~~~~~~~~~~~~~~~~^^
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/base.py", line 334, in dispatch_input
+[WARNING] stderr:     post_dispatch_input(*pop(0))
+[WARNING] stderr:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/base.py", line 263, in post_dispatch_input
+[WARNING] stderr:     listener.dispatch('on_motion', etype, me)
+[WARNING] stderr:     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "kivy/_event.pyx", line 731, in kivy._event.EventDispatcher.dispatch
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/core/window/__init__.py", line 1709, in on_motion
+[WARNING] stderr:     self.dispatch('on_touch_down', me)
+[WARNING] stderr:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "kivy/_event.pyx", line 731, in kivy._event.EventDispatcher.dispatch
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/core/window/__init__.py", line 1726, in on_touch_down
+[WARNING] stderr:     if w.dispatch('on_touch_down', touch):
+[WARNING] stderr:        ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "kivy/_event.pyx", line 731, in kivy._event.EventDispatcher.dispatch
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/uix/screenmanager.py", line 1210, in on_touch_down
+[WARNING] stderr:     return super(ScreenManager, self).on_touch_down(touch)
+[WARNING] stderr:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/uix/widget.py", line 589, in on_touch_down
+[WARNING] stderr:     if child.dispatch('on_touch_down', touch):
+[WARNING] stderr:        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "kivy/_event.pyx", line 731, in kivy._event.EventDispatcher.dispatch
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/uix/relativelayout.py", line 306, in on_touch_down
+[WARNING] stderr:     ret = super(RelativeLayout, self).on_touch_down(touch)
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/uix/widget.py", line 589, in on_touch_down
+[WARNING] stderr:     if child.dispatch('on_touch_down', touch):
+[WARNING] stderr:        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "kivy/_event.pyx", line 731, in kivy._event.EventDispatcher.dispatch
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/uix/widget.py", line 589, in on_touch_down
+[WARNING] stderr:     if child.dispatch('on_touch_down', touch):
+[WARNING] stderr:        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "kivy/_event.pyx", line 731, in kivy._event.EventDispatcher.dispatch
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/uix/widget.py", line 589, in on_touch_down
+[WARNING] stderr:     if child.dispatch('on_touch_down', touch):
+[WARNING] stderr:        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "kivy/_event.pyx", line 731, in kivy._event.EventDispatcher.dispatch
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/uix/behaviors/button.py", line 151, in on_touch_down
+[WARNING] stderr:     self.dispatch('on_press')
+[WARNING] stderr:     ~~~~~~~~~~~~~^^^^^^^^^^^^
+[WARNING] stderr:   File "kivy/_event.pyx", line 727, in kivy._event.EventDispatcher.dispatch
+[WARNING] stderr:   File "kivy/_event.pyx", line 1307, in kivy._event.EventObservers.dispatch
+[WARNING] stderr:   File "kivy/_event.pyx", line 1231, in kivy._event.EventObservers._dispatch
+[WARNING] stderr:   File "/storage/emulated/0/Project/water_calc.py", line 514, in _export_pdf
+[WARNING] stderr:     path, error = generate_pdf_report(self.last_data)
+[WARNING] stderr:                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "/storage/emulated/0/Project/water_calc.py", line 176, in generate_pdf_report
+[WARNING] stderr:     pdf.multi_cell(0, 6, f"P = (q_hr,u · U) / (3600 · q0 · N) = ({data['q_hr_u']} · {data['U']:g}) / (3600 · {data['q0']} · {data['N']:g}) = {data['P']:.5f}")
+[WARNING] stderr:     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/fpdf/fpdf.py", line 300, in wrapper
+[WARNING] stderr:     return fn(*args, **kwargs)
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/fpdf/deprecation.py", line 36, in wrapper
+[WARNING] stderr:     return fn(*args, **kwargs)
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/fpdf/fpdf.py", line 5366, in multi_cell
+[WARNING] stderr:     text_line = multi_line_break.get_line()
+[WARNING] stderr:   File "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/fpdf/line_break.py", line 978, in get_line
+[WARNING] stderr:     raise FPDFException(
+[WARNING] stderr:         "Not enough horizontal space to render a single character"
+[WARNING] stderr:     )
+[WARNING] stderr: fpdf.errors.FPDFException: Not enough horizontal space to render a single character

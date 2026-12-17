@@ -1,0 +1,156 @@
+[INFO   ] Logger: Record log in /storage/emulated/0/Project/.kivy/logs/kivy_26-12-03_18.txt
+[INFO   ] Kivy: v2.3.1
+[INFO   ] Kivy: Installed at "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/__init__.py"
+[INFO   ] Python: v3.13.13 (main, May 12 2026, 00:20:28) [GCC 11.4.0]
+[INFO   ] Python: Interpreter at "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/bin/python3"
+[INFO   ] Logger: Purge log fired. Processing...
+[INFO   ] Logger: Purge finished!
+[INFO   ] Factory: 195 symbols loaded
+[INFO   ] Image: Providers: img_tex, img_dds, img_sdl2, img_pil (img_ffpyplayer ignored)
+[INFO   ] Text: Provider: sdl2
+[INFO   ] Window: Provider: sdl2
+[INFO   ] GL: Using the "OpenGL ES 2" graphics system
+[INFO   ] GL: Backend used <sdl2>
+[INFO   ] GL: OpenGL version <b'OpenGL ES 3.2 V@0762.41 (GIT@f6b5df5188, I29aebc4401, 1758283784) (Date:09/19/25)'>
+[INFO   ] GL: OpenGL vendor <b'Qualcomm'>
+[INFO   ] GL: OpenGL renderer <b'Adreno (TM) 750'>
+[INFO   ] GL: OpenGL parsed version: 3, 2
+[INFO   ] GL: Texture max size <16384>
+[INFO   ] GL: Texture max units <16>
+[INFO   ] Window: auto add sdl2 input provider
+[INFO   ] Window: virtual keyboard not allowed, single mode, not docked
+[INFO   ] GL: NPOT texture support is available
+[WARNING] Base: Unknown <android> provider
+[INFO   ] Base: Start application main loop
+[DEBUG  ] Reading 'head' table from disk
+[DEBUG  ] Decompiling 'head' table
+[DEBUG  ] Reading 'glyf' table from disk
+[DEBUG  ] Decompiling 'glyf' table
+[DEBUG  ] Reading 'loca' table from disk
+[DEBUG  ] Decompiling 'loca' table
+[DEBUG  ] Reading 'maxp' table from disk
+[DEBUG  ] Decompiling 'maxp' table
+[DEBUG  ] Reading 'post' table from disk
+[DEBUG  ] Decompiling 'post' table
+[DEBUG  ] Reading 'cmap' table from disk
+[DEBUG  ] Decompiling 'cmap' table
+[DEBUG  ] Reading 'hmtx' table from disk
+[DEBUG  ] Decompiling 'hmtx' table
+[DEBUG  ] Reading 'hhea' table from disk
+[DEBUG  ] Decompiling 'hhea' table
+[DEBUG  ] Reading 'OS/2' table from disk
+[DEBUG  ] Decompiling 'OS/2' table
+[DEBUG  ] Reading 'cmap' table from disk
+[DEBUG  ] Decompiling 'cmap' table
+[DEBUG  ] Reading 'name' table from disk
+[DEBUG  ] Decompiling 'name' table
+[DEBUG  ] Page break on page 1 at y=282 for element of height 8 > 277
+[DEBUG  ] Reading 'GDEF' table from disk
+[DEBUG  ] Decompiling 'GDEF' table
+[DEBUG  ] Reading 'GSUB' table from disk
+[DEBUG  ] Decompiling 'GSUB' table
+[DEBUG  ] Reading 'GPOS' table from disk
+[DEBUG  ] Decompiling 'GPOS' table
+[DEBUG  ] Took 0.000s to load 'maxp'
+[DEBUG  ] Took 0.000s to prune 'maxp'
+[INFO   ] maxp pruned
+[DEBUG  ] Took 0.000s to load 'cmap'
+[DEBUG  ] Took 0.000s to prune 'cmap'
+[INFO   ] cmap pruned
+[DEBUG  ] Took 0.000s to load 'post'
+[DEBUG  ] Took 0.000s to prune 'post'
+[INFO   ] post pruned
+[INFO   ] GDEF dropped
+[INFO   ] GPOS dropped
+[INFO   ] GSUB dropped
+[DEBUG  ] Reading 'gvar' table from disk
+[DEBUG  ] Decompiling 'gvar' table
+[DEBUG  ] Reading 'fvar' table from disk
+[DEBUG  ] Decompiling 'fvar' table
+[DEBUG  ] Took 0.008s to load 'gvar'
+[DEBUG  ] Took 0.000s to prune 'gvar'
+[INFO   ] gvar pruned
+[DEBUG  ] Took 0.000s to load 'glyf'
+[DEBUG  ] Took 0.000s to prune 'glyf'
+[INFO   ] glyf pruned
+[DEBUG  ] Took 0.000s to close glyph list over character maps
+[INFO   ] Added gid0 to subset
+[INFO   ] Added first four glyphs to subset
+[INFO   ] Closing glyph list over 'glyf': 116 glyphs before
+[INFO   ] Glyph names: ['.notdef', 'C', 'D', 'H', 'L', 'N', 'P', 'R', 'U', 'W', 'a', 'alpha', 'approxequal', 'asciicircum', 'asterisk', 'c', 'colon', 'comma', 'd', 'e', 'eight', 'equal', 'five', 'four', 'g', 'guillemotleft', 'guillemotright', 'h', 'hyphen', 'i', 'l', 'lambda', 'm', 'n', 'nine', 'nu', 'o', 'one', 'parenleft', 'parenright', 'percent', 'period', 'pi', 'plus', 'q', 'r', 's', 'seven', 'six', 'slash', 'space', 't', 'three', 'two', 'u', 'underscore', 'uni0000', 'uni0001', 'uni0009', 'uni00B2', 'uni0394', 'uni0410', 'uni0411', 'uni0412', 'uni0413', 'uni0414', 'uni0415', 'uni0416', 'uni0418', 'uni041A', 'uni041C', 'uni041D', 'uni041E', 'uni041F', 'uni0420', 'uni0421', 'uni0422', 'uni0423', 'uni0424', 'uni0425', 'uni0427', 'uni042F', 'uni0430', 'uni0431', 'uni0432', 'uni0433', 'uni0434', 'uni0435', 'uni0436', 'uni0437', 'uni0438', 'uni0439', 'uni043A', 'uni043B', 'uni043C', 'uni043D', 'uni043E', 'uni043F', 'uni0440', 'uni0441', 'uni0442', 'uni0443', 'uni0444', 'uni0445', 'uni0446', 'uni0447', 'uni0448', 'uni0449', 'uni044A', 'uni044B', 'uni044C', 'uni044D', 'uni044E', 'uni044F', 'v', 'zero']
+[INFO   ] Glyph IDs:   [0, 1, 2, 3, 5, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 34, 40, 41, 45, 49, 51, 53, 55, 58, 60, 67, 68, 70, 72, 73, 74, 76, 77, 78, 81, 82, 83, 84, 86, 87, 88, 89, 90, 91, 110, 116, 125, 561, 570, 579, 581, 622, 623, 624, 626, 628, 629, 631, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 1345, 2552, 2565, 2568, 2569, 2570, 2571, 2573, 2574, 2575, 2576, 2577, 2578, 2579, 2580, 2581, 2582, 2583, 2584, 2585, 2586, 2587, 2588]
+[INFO   ] Closed glyph list over 'glyf': 132 glyphs after
+[INFO   ] Glyph names: ['.notdef', 'A', 'B', 'C', 'D', 'E', 'Gamma', 'H', 'L', 'M', 'N', 'O', 'P', 'Pi', 'R', 'T', 'U', 'W', 'X', 'a', 'alpha', 'approxequal', 'asciicircum', 'asterisk', 'breve', 'c', 'colon', 'comma', 'd', 'e', 'eight', 'equal', 'five', 'four', 'g', 'glyph01965', 'guillemotleft', 'guillemotright', 'guilsinglleft', 'guilsinglright', 'h', 'hyphen', 'i', 'l', 'lambda', 'm', 'n', 'nine', 'nu', 'o', 'one', 'p', 'parenleft', 'parenright', 'percent', 'period', 'pi', 'plus', 'q', 'r', 's', 'seven', 'six', 'slash', 'space', 't', 'three', 'two', 'u', 'underscore', 'uni0000', 'uni0001', 'uni0009', 'uni00B2', 'uni0394', 'uni0410', 'uni0411', 'uni0412', 'uni0413', 'uni0414', 'uni0415', 'uni0416', 'uni0418', 'uni041A', 'uni041C', 'uni041D', 'uni041E', 'uni041F', 'uni0420', 'uni0421', 'uni0422', 'uni0423', 'uni0424', 'uni0425', 'uni0427', 'uni042F', 'uni0430', 'uni0431', 'uni0432', 'uni0433', 'uni0434', 'uni0435', 'uni0436', 'uni0437', 'uni0438', 'uni0439', 'uni043A', 'uni043B', 'uni043C', 'uni043D', 'uni043E', 'uni043F', 'uni0440', 'uni0441', 'uni0442', 'uni0443', 'uni0444', 'uni0445', 'uni0446', 'uni0447', 'uni0448', 'uni0449', 'uni044A', 'uni044B', 'uni044C', 'uni044D', 'uni044E', 'uni044F', 'v', 'x', 'y', 'zero']
+[INFO   ] Glyph IDs:   [0, 1, 2, 3, 5, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 34, 38, 39, 40, 41, 42, 45, 49, 50, 51, 52, 53, 55, 57, 58, 60, 61, 67, 68, 70, 72, 73, 74, 76, 77, 78, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 93, 94, 110, 116, 125, 393, 560, 561, 565, 570, 579, 581, 622, 623, 624, 626, 628, 629, 631, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 1145, 1146, 1345, 1965, 2552, 2565, 2568, 2569, 2570, 2571, 2573, 2574, 2575, 2576, 2577, 2578, 2579, 2580, 2581, 2582, 2583, 2584, 2585, 2586, 2587, 2588]
+[DEBUG  ] Took 0.004s to close glyph list over 'glyf'
+[INFO   ] Retaining 132 glyphs
+[INFO   ] head subsetting not needed
+[INFO   ] hhea subsetting not needed
+[INFO   ] maxp subsetting not needed
+[INFO   ] OS/2 subsetting not needed
+[DEBUG  ] Took 0.000s to subset 'hmtx'
+[INFO   ] hmtx subsetted
+[DEBUG  ] Took 0.002s to subset 'cmap'
+[INFO   ] cmap subsetted
+[INFO   ] loca subsetting not needed
+[DEBUG  ] Took 0.000s to subset 'post'
+[INFO   ] post subsetted
+[DEBUG  ] Reading 'HVAR' table from disk
+[DEBUG  ] Decompiling 'HVAR' table
+[DEBUG  ] Took 0.007s to subset 'HVAR'
+[INFO   ] HVAR subsetted
+[INFO   ] STAT subsetting not needed
+[INFO   ] fvar subsetting not needed
+[INFO   ] avar subsetting not needed
+[DEBUG  ] Took 0.035s to subset 'gvar'
+[INFO   ] gvar subsetted
+[INFO   ] name subsetting not needed
+[DEBUG  ] Took 0.001s to subset 'glyf'
+[INFO   ] glyf subsetted
+[DEBUG  ] Took 0.000s to subset GlyphOrder
+[DEBUG  ] Took 0.000s to prune 'head'
+[INFO   ] head pruned
+[INFO   ] OS/2 Unicode ranges pruned: [0, 1, 7, 9, 38]
+[INFO   ] OS/2 CodePage ranges pruned: [2]
+[DEBUG  ] Took 0.000s to prune 'glyf'
+[INFO   ] glyf pruned
+[DEBUG  ] Reading 'STAT' table from disk
+[DEBUG  ] Decompiling 'STAT' table
+[DEBUG  ] Reading 'avar' table from disk
+[DEBUG  ] Decompiling 'avar' table
+[DEBUG  ] Took 0.003s to prune 'name'
+[INFO   ] name pruned
+[DEBUG  ] Compiling 'glyf' table
+[DEBUG  ] Writing 'glyf' table to disk
+[DEBUG  ] Compiling 'maxp' table
+[DEBUG  ] Writing 'maxp' table to disk
+[DEBUG  ] Compiling 'loca' table
+[DEBUG  ] Writing 'loca' table to disk
+[DEBUG  ] Compiling 'head' table
+[DEBUG  ] Writing 'head' table to disk
+[DEBUG  ] Compiling 'hmtx' table
+[DEBUG  ] Writing 'hmtx' table to disk
+[DEBUG  ] Compiling 'hhea' table
+[DEBUG  ] Writing 'hhea' table to disk
+[DEBUG  ] Compiling 'OS/2' table
+[DEBUG  ] Writing 'OS/2' table to disk
+[DEBUG  ] Compiling 'cmap' table
+[DEBUG  ] Writing 'cmap' table to disk
+[DEBUG  ] Compiling 'name' table
+[DEBUG  ] Writing 'name' table to disk
+[DEBUG  ] Compiling 'post' table
+[DEBUG  ] Writing 'post' table to disk
+[DEBUG  ] Compiling 'HVAR' table
+[DEBUG  ] Writing 'HVAR' table to disk
+[DEBUG  ] Compiling 'STAT' table
+[DEBUG  ] Writing 'STAT' table to disk
+[DEBUG  ] Compiling 'fvar' table
+[DEBUG  ] Writing 'fvar' table to disk
+[DEBUG  ] Compiling 'avar' table
+[DEBUG  ] Writing 'avar' table to disk
+[DEBUG  ] Compiling 'gvar' table
+[DEBUG  ] Writing 'gvar' table to disk
+[DEBUG  ] Final size summary of the biggest document sections:
+[DEBUG  ] - pages: 2.5KiB
+[DEBUG  ] - fonts: 68.4KiB
+[INFO   ] Base: Leaving application in progress...
